@@ -3,7 +3,7 @@
 Project name: **EasyNews — Tech news in simple English**
 Demo link: (GitHub Pages URL — add after the repo is published)
 Repo: (GitHub repo URL — add after the repo is created)
-Video: (2–4 min demo video — record after the payout check comes back)
+Video: demo.mp4 in this repo (2 min 26 sec, 1280×720, recorded 2026-12-01, real screen recording + voiceover) — host it and paste the URL into Devpost's video field (recommended, not strictly required; a live demo link is also provided).
 
 ## The problem
 
